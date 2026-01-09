@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hitung Gaji Karyawan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <table class="calculator-table">
+        <tr>
+            <td class="input-cell">
+                <h3>Hitung Gaji Karyawan</h3>
+                <table class="form-table">
+                    <tr>
+                        <td>Gaji Pokok (Rp) :</td>
+                        <td><input type="text" id="gajiPokok" value="5000000"></td>
+                    </tr>
+                    <tr>
+                        <td>Jumlah Jam Lembur :</td>
+                        <td><input type="text" id="jamLembur" value="20"></td>
+                    </tr>
+                    <tr>
+                        <td colspan="2"><button onclick="hitungGaji()">Hitung Gaji</button></td>
+                    </tr>
+                </table>
+            </td>
+            <td class="output-cell">
+                <h3>OUTPUT</h3>
+                <table class="output-table">
+                    <tr>
+                        <td>Gaji Pokok:</td>
+                        <td id="outputGajiPokok">Rp 5.000.000</td>
+                    </tr>
+                    <tr>
+                        <td>Total Gaji Lembur:</td>
+                        <td id="outputGajiLembur">Rp 400.000</td>
+                    </tr>
+                    <tr>
+                        <td>Gaji Kotor:</td>
+                        <td id="outputGajiKotor">Rp 5.400.000</td>
+                    </tr>
+                    <tr>
+                        <td>Pajak:</td>
+                        <td id="outputPajak">Rp 540.000</td>
+                    </tr>
+                    <tr>
+                        <td>Gaji Bersih:</td>
+                        <td id="outputGajiBersih">Rp 4.860.000</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+
+    <script src="script.js"></script>
+</body>
+</html>

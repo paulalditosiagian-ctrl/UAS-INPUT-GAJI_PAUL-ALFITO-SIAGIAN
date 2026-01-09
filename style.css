@@ -1,0 +1,89 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: white;
+}
+
+.description {
+    margin-bottom: 20px;
+    font-size: 13px;
+    line-height: 1.5;
+    text-align: justify;
+}
+
+.description ul {
+    margin: 10px 0 10px 20px;
+}
+
+.description li {
+    margin: 5px 0;
+}
+
+.calculator-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.input-cell, .output-cell {
+    width: 50%;
+    border: 1px solid black;
+    padding: 15px;
+    vertical-align: top;
+}
+
+h3 {
+    text-align: center;
+    margin: 0 0 15px 0;
+    font-size: 16px;
+}
+
+.form-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.form-table td {
+    padding: 5px 0;
+}
+
+.form-table input {
+    width: 100%;
+    padding: 3px;
+    border: 1px solid #666;
+    font-size: 13px;
+}
+
+button {
+    width: 100%;
+    padding: 5px;
+    margin-top: 5px;
+    background-color: #e0e0e0;
+    border: 1px solid #666;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.output-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.output-table tr {
+    border-bottom: 1px solid #999;
+}
+
+.output-table tr:last-child {
+    border-bottom: none;
+}
+
+.output-table td {
+    padding: 8px 5px;
+}
+
+.output-table td:first-child {
+    width: 60%;
+}
+
+.output-table td:last-child {
+    text-align: right;
+}
